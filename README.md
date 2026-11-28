@@ -18,6 +18,7 @@ Forensic artifacts, such as file hashes, domains, IP addresses and detection sig
 
 ### Indicators
 
+- [BlessedRebuS/Krawl](https://github.com/BlessedRebuS/Krawl/blob/main/banlist.txt) - Weekly plain-text list of IPv4 addresses classified as attackers by the Krawl web honeypot, ready to load into a firewall.
 - [CIRCL OSINT Feed](https://www.circl.lu/doc/misp/feed-osint/) - CIRCL's public MISP feed of indicators from open-source reporting, ready to subscribe to from a MISP instance.
 - [Cisco-Talos/IOCs](https://github.com/Cisco-Talos/IOCs) - IOCs from Cisco Talos.
 - [CyberBriefing IOC API](https://cyberbriefing.info) - Vendor-operated REST API that puts active IOCs from public feeds (AlienVault OTX, Abuse.ch URLhaus, ThreatFox, CISA KEV, Tor exit nodes, OpenPhish) behind one query interface; free tier requires an API key.
