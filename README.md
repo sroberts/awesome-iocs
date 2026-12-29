@@ -34,6 +34,7 @@ Forensic artifacts, such as file hashes, domains, IP addresses and detection sig
 - [cystack/stealer-fingerprints](https://github.com/cystack/stealer-fingerprints) - Fingerprints of infostealer log formats (banner strings, field signatures, YARA rules) for 30+ families including RedLine, Vidar, Lumma and StealC, for identifying which stealer produced a leaked log.
 - [eset/malware-ioc](https://github.com/eset/malware-ioc) - Indicators from ESET research publications, one directory per report and actively updated.
 - [hvs-consulting/ioc_signatures](https://github.com/hvs-consulting/ioc_signatures) - IOCs, CSV context and YARA rules from HvS-Consulting incident response work, organized by threat actor or campaign for threat hunting.
+- [ioc.waqasobeidy.com](https://ioc.waqasobeidy.com) - Community-operated feed aggregating Agentic Offensive Framework (ARTEX, PentAGI, CAIRN, HexStrike) IPs and domains from 11 public and SOC-confirmed sources, updated every 30 minutes with GeoIP/ASN context, REST API, EDL, CSV, STIX 2.1, RSS, and a read-only MCP endpoint.
 - [trilwu/apttrail](https://github.com/trilwu/apttrail) - APT indicators that carry the actor they belong to, its MITRE ATT&CK group ID, when they first appeared and the report that published them.
 - [volexity/threat-intel](https://github.com/volexity/threat-intel) - IOCs from Volexity public threat research blog posts, organized by year and post.
 
